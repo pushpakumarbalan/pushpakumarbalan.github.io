@@ -4,15 +4,19 @@ import Link from "next/link";
 export default function Page() {
   return (
     <section>
-      <Image
-        src="/profile.png"
-        alt="Portrait of Pushpa Kumar Balan"
-        className="rounded-lg bg-gray-100 block lg:mt-5 mt-0 lg:mb-5 mb-10 mx-auto sm:float-right sm:ml-8 sm:mb-8"
-        unoptimized
-        width={280}
-        height={320}
-        priority
-      />
+      <figure className="w-[280px] max-w-full lg:mt-5 mt-0 lg:mb-5 mb-10 mx-auto sm:float-right sm:ml-8 sm:mb-8">
+        <Image
+          src="/profilepic.png"
+          alt="Pushpa Kumar Balan at Sugarloaf Mountain, Rio de Janeiro"
+          className="rounded-lg bg-gray-100 block"
+          width={280}
+          height={210}
+          priority
+        />
+        <figcaption className="mt-2 text-center text-xs text-neutral-500 dark:text-neutral-400">
+          Sugarloaf Mountain, Rio de Janeiro, Brazil
+        </figcaption>
+      </figure>
       <h1 className="mb-8 text-2xl font-medium">Pushpa Kumar Balan</h1>
       <div className="prose prose-neutral dark:prose-invert">
         <p>
