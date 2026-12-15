@@ -1,12 +1,12 @@
 import Image from "next/image";
-import { socialLinks } from "./lib/config";
+import Link from "next/link";
 
 export default function Page() {
   return (
     <section>
       <Image
         src="/profile.png"
-        alt="Profile photo"
+        alt="Portrait of Pushpa Kumar Balan"
         className="rounded-lg bg-gray-100 block lg:mt-5 mt-0 lg:mb-5 mb-10 mx-auto sm:float-right sm:ml-8 sm:mb-8"
         unoptimized
         width={280}
@@ -15,34 +15,33 @@ export default function Page() {
       />
       <h1 className="mb-8 text-2xl font-medium">Pushpa Kumar Balan</h1>
       <div className="prose prose-neutral dark:prose-invert">
-          <p>
-            I’m a new grad master's student in Computer Science.
-            
-            {/* , advised by{' '}
-            <a
-              href="https://scholar.google.com/citations?user=mrnoXWYAAAAJ&hl"
-              target="_blank"
-              rel="noreferrer"
-              style={{ textDecoration: 'none', color: 'inherit' }}
-            >
-              Prof. Aijing Feng,
-            </a> currently working on Bioinformatics + Gen AI. */}
-          </p>
+        <p>
+          I’m currently a research engineer at University of Missouri.
+        </p>
 
-          <p>
-            My research interests include multimodal models (e.g., vision, language, and speech), RL agents, and Gen AI,
-            with a focus on improving inference, optimization, and scalability. I am interested in extending these models to
-            cross-disciplinary domains.
-          </p>
+        <p>
+          My research focuses on robotics, reinforcement learning, and
+          computer vision: building agents that perceive, reason, and act in
+          the physical world, and that are efficient to train and reliable to
+          deploy.
+        </p>
 
-          <p>
-            I’m also keen on challenges in representation learning, causal reasoning, and developing trustworthy, efficient,
-            and interpretable AI systems.
-          </p>
+        <p>
+          This builds on my work with multimodal models (vision, language, and
+          speech) and generative AI, where I focus on inference, optimization,
+          and scalability. I’m also interested in representation learning,
+          causal reasoning, and trustworthy, interpretable AI systems.
+        </p>
 
-
+        <p>
+          My research has been supported by the Tinker Research Grant from
+          Thinking Machines and the Cohere Labs Catalyst Grant. I serve as an
+          Area Chair for ICASSP 2026 and review for AAAI, IEEE Transactions on
+          Medical Imaging, and workshops at NeurIPS, ICML, and ICLR. See{" "}
+          <Link href="/awards">awards</Link> and{" "}
+          <Link href="/services">services</Link> for the full lists.
+        </p>
       </div>
-      
     </section>
   );
 }

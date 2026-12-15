@@ -7,6 +7,6 @@ export default function robots() {
         userAgent: "*",
       },
     ],
-    sitemap: `${metaData.baseUrl}/sitemap.xml`,
+    sitemap: `${metaData.baseUrl.replace(/\/$/, "")}/sitemap.xml`,
   };
 }
